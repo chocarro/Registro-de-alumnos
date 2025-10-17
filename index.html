@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validación de Alumnos con RegExp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Validación y visualización de alumnos con Expresiones Regulares</h1>
+
+  <section id="formulario">
+    <h2>Agregar alumno</h2>
+    <form id="alumnoForm">
+      <label>Nombre:
+        <input type="text" id="nombre" required>
+      </label>
+      <label>Apellidos:
+        <input type="text" id="apellidos" required>
+      </label>
+      <label>Email:
+        <input type="email" id="email" required>
+      </label>
+      <label>DNI:
+        <input type="text" id="dni" required>
+      </label>
+      <label>Teléfono:
+        <input type="text" id="telefono" required>
+      </label>
+      <button type="submit">Añadir alumno</button>
+    </form>
+  </section>
+
+  <section id="tabla">
+    <h2>Listado de alumnos</h2>
+    <table id="tablaAlumnos">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Apellidos</th>
+          <th>Email</th>
+          <th>DNI</th>
+          <th>Teléfono</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button id="validarBtn">Validar datos</button>
+    <p id="mensajeValidacion"></p>
+  </section>
+
+  <section id="busqueda">
+    <h2>Búsqueda avanzada (RegExp personalizada)</h2>
+    <input type="text" id="regexInput" placeholder="Ej: @gmail.com$">
+    <button id="buscarBtn">Buscar</button>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
